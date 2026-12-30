@@ -1,0 +1,6 @@
+{
+  "name": "Vaguecine",
+  "description": "Stop guessing. Start agreeing. Transform vague client project requests into structured, evidence-backed project briefs before a price or deadline is promised.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
